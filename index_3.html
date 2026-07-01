@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Report: SEO AI Visibility | โรงพยาบาลจักษุกรุงเทพ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700;800&family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --beh-navy:#0057A8;--beh-sky:#4A9ED4;--beh-teal-soft:#A8C4CC;
+  --beh-gold:#C9A84C;--beh-white-warm:#F8F9FA;--beh-charcoal:#2C3E50;
+  --beh-gray-light:#E8EDF2;--beh-success:#27AE60;
+  --font-heading:'Prompt','Sarabun',sans-serif;--font-body:'Sarabun','Prompt',sans-serif;
+  --radius-card:12px;--radius-badge:6px;
+  --shadow-card:0 2px 10px rgba(0,87,168,.08);--shadow-highlight:0 6px 20px rgba(0,87,168,.16);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:var(--font-body);background:var(--beh-white-warm);color:var(--beh-charcoal);line-height:1.6;padding:24px 16px}
+.wrap{max-width:1000px;margin:0 auto}
+
+/* HEADER */
+.header{background:linear-gradient(135deg,var(--beh-navy),var(--beh-sky));color:#fff;border-radius:var(--radius-card);padding:32px 36px;box-shadow:var(--shadow-highlight);margin-bottom:24px}
+.header .brand{display:flex;align-items:center;gap:12px;font-family:var(--font-heading);font-weight:700;font-size:clamp(18px,2.4vw,24px);margin-bottom:8px}
+.header .brand .ico{font-size:1.4em}
+.header h1{font-family:var(--font-heading);font-weight:800;font-size:clamp(22px,3.2vw,32px);line-height:1.25;margin-bottom:14px}
+.header .meta{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13px;opacity:.95;border-top:1px solid rgba(255,255,255,.25);padding-top:14px}
+.header .goal{margin-top:14px;background:rgba(255,255,255,.14);border-radius:var(--radius-badge);padding:12px 16px;font-size:14px}
+
+/* SECTION */
+.section{margin-bottom:24px}
+.section-title{font-family:var(--font-heading);font-weight:700;font-size:clamp(15px,2vw,19px);color:var(--beh-navy);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.section-title .bar{width:5px;height:22px;background:var(--beh-gold);border-radius:3px}
+
+/* HIGHLIGHT CARDS */
+.highlights{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.hl-card{background:#fff;border-radius:var(--radius-card);padding:22px;box-shadow:var(--shadow-card);border-top:4px solid var(--beh-gold);text-align:center}
+.hl-card .num{font-family:var(--font-heading);font-weight:800;font-size:clamp(30px,5vw,44px);color:var(--beh-navy);line-height:1}
+.hl-card .num small{font-size:.45em;font-weight:600;color:var(--beh-sky)}
+.hl-card .label{font-weight:600;font-size:14px;margin-top:8px;color:var(--beh-charcoal)}
+.hl-card .sub{font-size:12.5px;color:#64748b;margin-top:6px}
+
+/* TREND CHART */
+.card{background:#fff;border-radius:var(--radius-card);padding:24px;box-shadow:var(--shadow-card)}
+.chart{display:flex;align-items:flex-end;justify-content:space-around;gap:16px;height:230px;padding:16px 8px 0;border-bottom:2px solid var(--beh-gray-light);margin-bottom:8px}
+.bar-group{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;flex:1}
+.bar-val{font-family:var(--font-heading);font-weight:700;color:var(--beh-navy);font-size:15px;margin-bottom:6px}
+.bar{width:70%;max-width:70px;background:linear-gradient(180deg,var(--beh-sky),var(--beh-navy));border-radius:8px 8px 0 0;transition:height .4s;min-height:6px}
+.bar-lbl{margin-top:10px;font-size:13px;font-weight:600;color:var(--beh-charcoal)}
+.chart-note{font-size:12.5px;color:#64748b;text-align:center;margin-top:10px}
+
+/* SOURCE TABLE */
+.src-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:16px}
+.src-item{background:var(--beh-white-warm);border-radius:var(--radius-badge);padding:14px;text-align:center;border:1px solid var(--beh-gray-light)}
+.src-item .s-name{font-weight:600;font-size:13px;color:var(--beh-charcoal)}
+.src-item .s-num{font-family:var(--font-heading);font-weight:700;font-size:22px;color:var(--beh-navy);margin-top:4px}
+.src-item.lead{background:linear-gradient(135deg,#fff7e6,#fff);border-color:var(--beh-gold)}
+.src-item.lead .s-num{color:var(--beh-gold)}
+
+/* BEFORE-AFTER FIX */
+.fix-list{list-style:none;display:flex;flex-direction:column;gap:10px}
+.fix-list li{background:#fff;border-radius:var(--radius-badge);padding:14px 16px;box-shadow:var(--shadow-card);border-left:4px solid var(--beh-success);font-size:14.5px;display:flex;gap:10px;align-items:flex-start}
+.fix-list li .ck{color:var(--beh-success);font-weight:700;flex-shrink:0}
+.impact-box{margin-top:14px;background:var(--beh-navy);color:#fff;border-radius:var(--radius-card);padding:18px 20px;font-size:14.5px}
+.impact-box b{color:var(--beh-gold)}
+
+/* NOTE / INFO */
+.info{background:#eef6fc;border-radius:var(--radius-badge);padding:14px 16px;font-size:13.5px;border-left:4px solid var(--beh-sky);margin-top:14px}
+
+/* NEXT STEPS */
+.next{background:linear-gradient(135deg,var(--beh-navy),#003d78);color:#fff;border-radius:var(--radius-card);padding:26px 30px;box-shadow:var(--shadow-highlight)}
+.next h3{font-family:var(--font-heading);font-weight:700;font-size:17px;margin-bottom:12px;color:#fff}
+.next ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+.next li{padding-left:26px;position:relative;font-size:14.5px;opacity:.96}
+.next li::before{content:"→";position:absolute;left:0;color:var(--beh-gold);font-weight:700}
+
+/* FOOTER */
+.footer{text-align:center;font-size:12px;color:#94a3b8;margin-top:28px;padding-top:16px;border-top:1px solid var(--beh-gray-light)}
+.footer b{color:var(--beh-charcoal)}
+
+@media(max-width:600px){
+  .header{padding:24px 20px}.card{padding:16px}.chart{height:180px}
+  body{padding:16px 10px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="brand"><span class="ico">🏥</span> โรงพยาบาลจักษุกรุงเทพ · Bangkok Eye Hospital</div>
+    <h1>Report: SEO &amp; AI Visibility<br>การมองเห็นเว็บไซต์บน AI Search</h1>
+    <div class="meta">
+      <span>📅 ช่วงข้อมูล: เม.ย. – มิ.ย. 2026</span>
+      <span>👤 ผู้จัดทำ: ฝ่าย Digital Marketing &amp; Web Admin</span>
+      <span>🗓 วันที่จัดทำ: 1 ก.ค. 2026</span>
+    </div>
+    <div class="goal">🎯 <b>เป้าหมาย:</b> เพิ่มการมองเห็นเว็บไซต์บน AI Search และผลการค้นหา เพื่อดึงดูดผู้ป่วยใหม่จากช่องทางออนไลน์ และลดการพึ่งพาโฆษณาแบบเสียเงินโดยไม่จำเป็น</div>
+  </div>
+
+  <!-- SECTION 1: HIGHLIGHTS -->
+  <div class="section">
+    <div class="section-title"><span class="bar"></span>ภาพรวมความสำเร็จ (Highlights)</div>
+    <div class="highlights">
+      <div class="hl-card">
+        <div class="num">~370</div>
+        <div class="label">ครั้งที่ AI ส่งคนเข้าเว็บ</div>
+        <div class="sub">ช่วง 3 เดือน · เติบโตต่อเนื่องทุกเดือน</div>
+      </div>
+      <div class="hl-card">
+        <div class="num">~3<small>เท่า</small></div>
+        <div class="label">การเติบโตจาก ChatGPT</div>
+        <div class="sub">เม.ย. 57 → มิ.ย. 144 ครั้ง</div>
+      </div>
+      <div class="hl-card">
+        <div class="num">2 <small>valid</small></div>
+        <div class="label">Schema ผ่านการทดสอบ Google</div>
+        <div class="sub">แก้ไขหน้าแรกเสร็จ · ไม่มี error</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 2: TREND -->
+  <div class="section">
+    <div class="section-title"><span class="bar"></span>AI เห็นเว็บเราแค่ไหน (ตรวจจาก GA4)</div>
+    <div class="card">
+      <div class="chart">
+        <div class="bar-group"><div class="bar-val">57</div><div class="bar" style="height:40%"></div><div class="bar-lbl">เม.ย.</div></div>
+        <div class="bar-group"><div class="bar-val">107</div><div class="bar" style="height:74%"></div><div class="bar-lbl">พ.ค.</div></div>
+        <div class="bar-group"><div class="bar-val">144</div><div class="bar" style="height:100%"></div><div class="bar-lbl">มิ.ย.</div></div>
+      </div>
+      <div class="chart-note">จำนวนครั้งที่ผู้ใช้คลิกเข้าเว็บผ่าน ChatGPT (แหล่ง AI อันดับ 1) — เติบโตเกือบ 3 เท่าใน 3 เดือน</div>
+
+      <div class="src-grid">
+        <div class="src-item lead"><div class="s-name">🏆 ChatGPT</div><div class="s-num">307</div></div>
+        <div class="src-item"><div class="s-name">Perplexity</div><div class="s-num">24</div></div>
+        <div class="src-item"><div class="s-name">Copilot</div><div class="s-num">23</div></div>
+        <div class="src-item"><div class="s-name">Gemini</div><div class="s-num">14</div></div>
+        <div class="src-item"><div class="s-name">Claude</div><div class="s-num">3</div></div>
+      </div>
+      <div class="info">📄 <b>หน้าที่ AI ชอบหยิบไปแนะนำ:</b> บทความเลสิก · ต้อกระจก · น้ำตาเทียม · โปรโมชัน FemtoLASIK · หน้าประวัติแพทย์ — สะท้อนว่าเนื้อหาให้ความรู้และข้อมูลแพทย์ที่ทำไว้เริ่มได้ผลจริง</div>
+    </div>
+  </div>
+
+  <!-- SECTION 3: GSC NOTE -->
+  <div class="section">
+    <div class="section-title"><span class="bar"></span>ทำไม GSC ยังไม่มีเมนู "Generative AI"</div>
+    <div class="card">
+      <p style="font-size:14.5px">Google เพิ่งเปิดรายงาน Generative AI (มิ.ย. 2026) และยัง<b>ทยอยปล่อยทีละประเทศ</b> เริ่มจากอังกฤษ (UK) ยังไม่ถึงประเทศไทย — <b>ไม่ใช่การตั้งค่าผิดของเรา</b> เพียงแต่ต้องรอ Google เปิดให้ ระหว่างนี้เราใช้ข้อมูลจาก GA4 วัดผล AI Search แทนได้อย่างแม่นยำ</p>
+    </div>
+  </div>
+
+  <!-- SECTION 4: FIXES -->
+  <div class="section">
+    <div class="section-title"><span class="bar"></span>สิ่งที่แก้ไขแล้ว &amp; ส่งผลอย่างไร</div>
+    <div class="card">
+      <p style="font-size:14px;margin-bottom:14px;color:#64748b">ตรวจพบว่าหน้าแรกมีโค้ด Schema (ข้อมูลโครงสร้างที่ช่วยให้ Google/AI เข้าใจเว็บ) ซ้ำซ้อน 2 ชุด และลิงก์โลโก้เสีย จึงดำเนินการแก้ไข:</p>
+      <ul class="fix-list">
+        <li><span class="ck">✔</span> รวม Schema 2 ชุดที่ซ้ำซ้อน เป็นชุดเดียวประเภท "Hospital" ที่สมบูรณ์</li>
+        <li><span class="ck">✔</span> แก้ลิงก์โลโก้และรูปภาพที่เสีย (404) ให้ใช้งานได้จริง</li>
+        <li><span class="ck">✔</span> เพิ่มข้อมูลที่ขาด: ที่อยู่เต็ม · พิกัด GPS · เวลาทำการ · ผู้ก่อตั้ง · โซเชียลครบ</li>
+        <li><span class="ck">✔</span> ผ่านการทดสอบ Google Rich Results Test เรียบร้อย ไม่มี error</li>
+      </ul>
+      <div class="impact-box">💡 <b>ส่งผลอย่างไร:</b> ช่วยให้ Google และ AI เข้าใจว่าเราคือโรงพยาบาลตา ระบุที่ตั้งและเวลาทำการได้ถูกต้อง — เพิ่มโอกาสถูกหยิบไปแสดงและอ้างอิงในผลการค้นหาและคำตอบของ AI</div>
+    </div>
+  </div>
+
+  <!-- SECTION 5: NEXT STEPS -->
+  <div class="section">
+    <div class="next">
+      <h3>🚀 แผนถัดไป — ดัน AI Visibility ต่อ</h3>
+      <ul>
+        <li>เพิ่ม <b>FAQ Schema</b> ในหน้าบทความ — AI ชอบเนื้อหาถาม-ตอบ หยิบไปตอบผู้ใช้ได้ง่ายขึ้น</li>
+        <li>เพิ่ม <b>Physician Schema</b> หน้าประวัติแพทย์ — ช่วยให้ AI แนะนำแพทย์ของเราเมื่อผู้ใช้ค้นหา "หมอตาเก่งที่ไหน"</li>
+        <li>ติดตามการเปิดใช้เมนู Generative AI ใน GSC เมื่อ Google ปล่อยถึงไทย</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer">
+    หมายเหตุ: ยอด Bing ใน GA4 (~2,300 ครั้ง) ไม่นับรวมเป็น AI เนื่องจากปนกับการค้นหาปกติ<br>
+    <b>โรงพยาบาลจักษุกรุงเทพ</b> · Digital Marketing &amp; Web Administration · รายงาน ณ วันที่ 1 ก.ค. 2026
+  </div>
+
+</div>
+</body>
+</html>
